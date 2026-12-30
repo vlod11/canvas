@@ -1,27 +1,26 @@
 # KonvaDraw
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 11.2.13.
+An Angular and Konva canvas editor experiment. The interface contains controls for adding circles, rectangles, text and images, and the source includes selection and shape-transform code.
 
-## Development server
+## Stack
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+Angular 12, TypeScript, Konva, NgRx and DevExtreme. See [`package.json`](package.json) for the recorded versions.
 
-## Code scaffolding
+## Run locally
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+From the repository root:
 
-## Build
+```sh
+npm install
+npm start
+```
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+The Angular development server normally runs at `http://localhost:4200/`. The project was built with an older Angular toolchain; dependency installation and the commands above have not been verified recently.
 
-## Running unit tests
+## Other commands
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- `npm run build` builds the application.
+- `npm test` starts the Karma unit tests.
+- `npm run e2e` starts the original Protractor end-to-end tests.
 
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Canvas components and services are in [`src/app/modules/canvas`](src/app/modules/canvas).
